@@ -1,0 +1,5 @@
+// Этот файл нужен просто для того чтобы git увидел папку features
+// Здесь будут лежать фичи приложения, например:
+// lib/features/documents/
+// lib/features/auth/
+// lib/features/settings/
